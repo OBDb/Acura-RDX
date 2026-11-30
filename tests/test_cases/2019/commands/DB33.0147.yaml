@@ -1,0 +1,11 @@
+command_id: DB33.0147
+test_cases:
+- expected_values:
+    TP_B: 14.90196
+  response: 18DAF1100341472655555555
+- expected_values:
+    TP_B: 15.29412
+  response: 18DAF1100341472755555555
+- expected_values:
+    TP_B: 15.68627
+  response: 18DAF1100341472855555555

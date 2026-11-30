@@ -1,0 +1,26 @@
+command_id: DB33.0166
+test_cases:
+- expected_values:
+    MAFA: 3.78125
+    MAFA_SUP: 1
+    MAFB: 0
+    MAFB_SUP: 0
+  response: 18DAF1100741660100790000
+- expected_values:
+    MAFA: 4.375
+    MAFA_SUP: 1
+    MAFB: 0
+    MAFB_SUP: 0
+  response: 18DAF11007416601008C0000
+- expected_values:
+    MAFA: 4.75
+    MAFA_SUP: 1
+    MAFB: 0
+    MAFB_SUP: 0
+  response: 18DAF1100741660100980000
+- expected_values:
+    MAFA: 5.40625
+    MAFA_SUP: 1
+    MAFB: 0
+    MAFB_SUP: 0
+  response: 18DAF1100741660100AD0000
