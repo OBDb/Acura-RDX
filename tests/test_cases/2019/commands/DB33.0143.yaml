@@ -1,0 +1,29 @@
+command_id: DB33.0143
+test_cases:
+- expected_values:
+    LOAD_ABS: 26.27451
+  response: 18DAF1100441430043555555
+- expected_values:
+    LOAD_ABS: 26.66667
+  response: 18DAF1100441430044555555
+- expected_values:
+    LOAD_ABS: 27.84314
+  response: 18DAF1100441430047555555
+- expected_values:
+    LOAD_ABS: 29.80392
+  response: 18DAF110044143004C555555
+- expected_values:
+    LOAD_ABS: 30.98039
+  response: 18DAF110044143004F555555
+- expected_values:
+    LOAD_ABS: 34.11765
+  response: 18DAF1100441430057555555
+- expected_values:
+    LOAD_ABS: 34.5098
+  response: 18DAF1100441430058555555
+- expected_values:
+    LOAD_ABS: 44.70588
+  response: 18DAF1100441430072555555
+- expected_values:
+    LOAD_ABS: 49.01961
+  response: 18DAF110044143007D555555
