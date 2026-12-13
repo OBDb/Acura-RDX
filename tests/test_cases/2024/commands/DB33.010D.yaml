@@ -20,13 +20,13 @@ test_cases:
 - expected_values:
     VSS: 129
   response: |-
-    18DAF11003410D81
+    18DAF11003410D80
     18DAF11E03410D81
 - expected_values:
-    VSS: 130
+    VSS: 132
   response: |-
-    18DAF11003410D82
-    18DAF11E03410D82
+    18DAF11003410D83
+    18DAF11E03410D84
 - expected_values:
     VSS: 0
   response: |-
