@@ -1,0 +1,22 @@
+command_id: DB33.0133
+test_cases:
+- expected_values:
+    BARO: 97
+  response: |-
+    18DAF11003413361
+    18DAF11E03413361
+- expected_values:
+    BARO: 98
+  response: |-
+    18DAF11003413361
+    18DAF11E03413362
+- expected_values:
+    BARO: 98
+  response: |-
+    18DAF11003413362
+    18DAF11E03413362
+- expected_values:
+    BARO: 98
+  response: |-
+    18DAF11E03413362
+    18DAF11003413362
