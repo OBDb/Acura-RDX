@@ -1,6 +1,16 @@
 command_id: DB33.0142
 test_cases:
 - expected_values:
+    VPWR: 11.49
+  response: |-
+    18DAF1100441422FDF
+    18DAF11E0441422CE2
+- expected_values:
+    VPWR: 11.753
+  response: |-
+    18DAF110044142310D
+    18DAF11E0441422DE9
+- expected_values:
     VPWR: 12.12
   response: |-
     18DAF11004414232CF
@@ -9,15 +19,15 @@ test_cases:
     VPWR: 13.91
   response: 18DAF1100441423656
 - expected_values:
-    VPWR: 13.363
+    VPWR: 13.41
   response: |-
-    18DAF1100441423769
-    18DAF11E0441423433
+    18DAF1100441423737
+    18DAF11E0441423462
 - expected_values:
-    VPWR: 13.68
+    VPWR: 13.482
   response: |-
-    18DAF11004414238E2
-    18DAF11E0441423570
+    18DAF11004414237FF
+    18DAF11E04414234AA
 - expected_values:
     VPWR: 14.587
   response: 18DAF11004414238FB
@@ -30,10 +40,10 @@ test_cases:
     18DAF110044142392D
     18DAF11E04414235AC
 - expected_values:
+    VPWR: 12.682
+  response: |-
+    18DAF11E0441422EE3
+    18DAF110044142318A
+- expected_values:
     VPWR: 13.607
   response: 18DAF11E0441423527
-- expected_values:
-    VPWR: 14.385
-  response: |-
-    18DAF11E0441423538
-    18DAF1100441423831
